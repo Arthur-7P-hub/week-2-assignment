@@ -1,0 +1,36 @@
+# 📝 Assignment: Introduction to SQL and Basic Queries
+
+This assignment covers the **fundamentals of SQL** by practicing simple queries to retrieve, filter, sort, and limit data from different tables in a database.
+
+---
+
+## 🎯 Learning Objectives
+- Understand the structure of SQL queries and how to retrieve specific data from a database.
+- Learn how to filter, sort, and limit results.
+- Gain experience in retrieving data from multiple tables and applying conditions in SQL queries.
+
+---
+
+## 📋 What You'll Need
+- 💻 A computer with internet access and a database setup (e.g., MySQL, PostgreSQL, etc.)
+- 📝 A text editor or SQL editor (e.g., Visual Studio Code, DBeaver, MySQL Workbench).
+- 📚 Basic knowledge of SQL and database management.
+
+---
+
+## 📂 Files
+- **answers.sql** → Contains all SQL queries for the assignment, with comments explaining each solution.
+
+---
+
+## 📝 Assignment Questions & Solutions
+1. **Retrieve `checkNumber`, `paymentDate`, and `amount` from the `payments` table.**  
+2. **Retrieve `orderDate`, `requiredDate`, and `status` of orders that are currently `'In Process'` from the `orders` table. Sort results in descending order of `orderDate`.**  
+3. **Display `firstName`, `lastName`, and `email` of employees whose job title is `'Sales Rep'`, ordered in descending order of `employeeNumber`.**  
+4. **Retrieve all columns and records from the `offices` table.**  
+5. **Fetch `productName` and `quantityInStock` from the `products` table. Sort by `buyPrice` (ascending) and limit results to 5 records.**
+
+---
+
+## 🚀 How to Run
+1. Open your SQL editor (e.g., MyS
